@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Album · Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">G</span><span>Gallery<span class="muted">.</span></span></a>
+    <a class="back-link" href="./">← Semua album</a>
+  </header>
+  <main class="container album-page">
+    <div class="album-topline"><a href="./" class="text-link">Album</a><span>/</span><span id="crumbName">Memuat...</span></div>
+    <section class="album-heading">
+      <div><p class="eyebrow">PHOTO ALBUM</p><h1 id="albumTitle">Memuat album...</h1><p id="albumDescription" class="intro-copy"></p></div>
+      <div class="album-actions"><span id="photoCount" class="muted small"></span><button id="downloadAlbum" class="button button-primary">↓ Download ZIP</button></div>
+    </section>
+    <section class="toolbar album-toolbar">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="photoSearch" type="search" placeholder="Cari nama foto..." autocomplete="off"><kbd>/</kbd></label>
+      <label class="sort-control"><span class="sr-only">Urutkan foto</span><select id="photoSort"><option value="newest">Terbaru</option><option value="oldest">Terlama</option><option value="az">Nama A–Z</option><option value="za">Nama Z–A</option></select></label>
+    </section>
+    <section id="photoGrid" class="photo-grid" aria-live="polite"></section>
+    <p id="photoEmpty" class="empty-state" hidden>Tidak ada foto yang cocok.</p>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> Photo Gallery</span><a href="./" class="text-link">Kembali ke album</a></footer>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Tampilan foto">
+    <button id="closeViewer" class="viewer-close" aria-label="Tutup">×</button>
+    <button id="prevPhoto" class="viewer-nav viewer-prev" aria-label="Foto sebelumnya">‹</button>
+    <figure class="viewer-figure"><img id="viewerImage" alt=""><figcaption><span id="viewerCaption"></span><a id="downloadPhoto" class="button button-primary" download>↓ Download</a></figcaption></figure>
+    <button id="nextPhoto" class="viewer-nav viewer-next" aria-label="Foto berikutnya">›</button>
+    <div class="viewer-counter" id="viewerCounter"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js"></script>
+  <script src="album.js"></script>
+</body>
+</html>

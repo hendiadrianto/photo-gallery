@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Koleksi foto dalam album.">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Beranda galeri"><span class="brand-mark">G</span><span>Gallery<span class="muted">.</span></span></a>
+    <div class="header-note">A collection of moments</div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">PHOTO COLLECTION</p>
+      <h1>Moments, <span class="muted">kept forever.</span></h1>
+      <p class="intro-copy">Jelajahi koleksi foto berdasarkan album.</p>
+    </section>
+
+    <section class="toolbar" aria-label="Pencarian dan pengurutan">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Cari album..." autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <label class="sort-control">
+        <span class="sr-only">Urutkan album</span>
+        <select id="sortSelect">
+          <option value="newest">Terbaru</option>
+          <option value="oldest">Terlama</option>
+          <option value="az">Nama A–Z</option>
+          <option value="za">Nama Z–A</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="section-heading">
+      <div><h2>Album</h2><p id="albumCount" class="muted small">Memuat album...</p></div>
+    </section>
+    <section id="albumGrid" class="album-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>Tidak ada album yang cocok.</p>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> Photo Gallery</span><span>Made for memories.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
