@@ -6,7 +6,6 @@
     "path": "photos/keluarga",
     "cover": "HND00001.webp",
     "date": "2024-05-20",
-    "visible": true,
     "status": "published",
     "photos": [
       { "file": "HND00001.webp", "title": "Momen Keluarga 1" },
