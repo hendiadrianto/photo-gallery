@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "keluarga",
+    "name": "Keluarga",
+    "description": "Koleksi momen berharga bersama keluarga.",
+    "path": "photos/keluarga",
+    "cover": "HND00001.webp",
+    "date": "2024-05-20",
+    "visible": true,
+    "status": "published",
+    "photos": [
+      { "file": "HND00001.webp", "title": "Momen Keluarga 1" },
+      { "file": "HND00002.webp", "title": "Momen Keluarga 2" },
+      { "file": "HND00003.webp", "title": "Momen Keluarga 3" },
+      { "file": "HND00007.webp", "title": "Momen Keluarga 4" },
+      { "file": "HND00008.webp", "title": "Momen Keluarga 5" },
+      { "file": "HND00009.webp", "title": "Momen Keluarga 6" }
+    ]
+  }
+]
