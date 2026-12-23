@@ -1,4 +1,4 @@
-# Photo Gallery
+# Ipil Photo Gallery
 
 Galeri foto statis berbasis GitHub Pages. Foto ditambahkan melalui Finder lalu di-push memakai GitHub Desktop. Tidak ada backend atau login admin.
 

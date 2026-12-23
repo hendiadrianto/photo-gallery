@@ -112,7 +112,7 @@ async function init() {
     const albums = Array.isArray(data) ? data : data.albums || [];
     album = albums.find(a => a.id === albumId && a.visible === true && a.status !== "draft" && a.status !== "hidden");
     if (!album) { document.querySelector("#albumTitle").textContent = "Album tidak ditemukan"; document.querySelector("#photoGrid").innerHTML = '<p class="muted">Album ini tidak tersedia untuk publik.</p>'; document.querySelector("#downloadAlbum").hidden = true; return; }
-    document.title = `${album.name} · Photo Gallery`;
+    document.title = `${album.name} · Ipil Photo Gallery`;
     document.querySelector("#albumTitle").textContent = album.name;
     document.querySelector("#crumbName").textContent = album.name;
     document.querySelector("#albumDescription").textContent = album.description || "";
